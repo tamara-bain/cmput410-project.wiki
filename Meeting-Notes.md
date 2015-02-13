@@ -1,7 +1,7 @@
 ## Meeting Minutes  
-- [Wednesday Feb. 11th](feb11)
+- [Wednesday Feb. 11th](#feb11)
 
-<a href="feb11"></a>
+<a href="#feb11"></a>
 ###Feb 11th meeting minutes  
 
 Requirements to meet:  
