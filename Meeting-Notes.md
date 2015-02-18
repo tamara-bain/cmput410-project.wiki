@@ -40,3 +40,7 @@ Rob
 
 Tamara  
 - Server Setup
+
+Dylan
+- Help Rob with views
+- Work on REST API
