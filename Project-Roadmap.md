@@ -13,7 +13,7 @@
 **Views:** login view, register view  
 **Templates:** login template, registration template  
 **Forms:** login form, registration form  
-**Models:**  user model, server model 
+**Models:**  user model, server model  
 **Admin:** users 
 
 **User Stories:**  
