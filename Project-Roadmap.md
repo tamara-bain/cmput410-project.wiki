@@ -19,7 +19,8 @@
 **Views:** feed view  
 **Templates:** feed template, post template, comment template    
 **Forms:** post form, comment form   
-**Models:**  post model,  comment model, permission model    
+**Models:**  post model,  comment model, permission model  
+**Admin Models:**  permission admin view    
 
 ![Feed Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/main_feed.png?raw=true)  
 
