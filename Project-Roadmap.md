@@ -8,7 +8,7 @@
 - [Search Module](#search)  
 - [Connect Module](#connect)  
 
-<a href="#login"></a>
+<a name="login"></a>
 ###Login Module  
 **Views:** login view, register view  
 **Templates:** login template, registration template  
@@ -24,7 +24,7 @@
 
 ![Login Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/login.png?raw=true)  
 
-<a href="#feed"></a>
+<a name="feed"></a>
 ###Feed Module  
 **Views:** feed view  
 **Templates:** feed template, post template, comment template    
@@ -42,7 +42,7 @@
 
 ![Feed Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/main_feed.png?raw=true)  
 
-<a href="#user"></a>
+<a name="user"></a>
 ###User Module   
 **Views:** user profile view, user edit view    
 **Templates:** user profile template, user edit template    
@@ -60,7 +60,7 @@
 ![Other User Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/other_users.png?raw=true)  
 ![User Edit Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/edit_profile.png?raw=true)  
 
-<a href="#friends"></a>
+<a name="friends"></a>
 ###Friends Module 
 **Views:** friends view (js popup), friend request view (js popup)   
 **Templates:** friends template, request template   
@@ -78,7 +78,7 @@
 ![Friends Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/friends.png)  
 ![Request Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/requests.png?raw=true)  
 
-<a href="#image"></a>
+<a name="image"></a>
 ###Image Module  
 **Models:**  image model  
 
@@ -88,7 +88,7 @@ Edit to: post form,  feed view
 * As an author, posts I create can link to images.  
 * As a server admin, images can be hosted on my server.  
 
-<a href="#perms"></a>
+<a name="perms"></a>
 ###Permission Module  
 **Models:**  permission model (public, friends of friends, friends, local friends, user, private)   
 **Admin:**  permission admin view  
@@ -106,14 +106,14 @@ Edit to:  post form, feed view
 * As an author I should be able to browse the posts of others depending on my status  
 * As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.  
 
-<a href="#search"></a>
+<a name="search"></a>
 ###Search Module  
 **Views:** search view    
 **Templates:** search results template     
 
 ![Search Mockup](https://github.com/Tamarabyte/cmput410-project/blob/master/Mockups/search.png?raw=true)  
 
-<a href="#connect"></a>
+<a name="connect"></a>
 ###Connect Module  
 **Nodes:** nodes model  
 **Admin:** nodes admin view, server    
