@@ -1,5 +1,8 @@
 Welcome to the cmput410-project wiki!
 
+### API Documentation ###
+[API Docs](https://github.com/Tamarabyte/cmput410-project/wiki/API-Documentation)  
+
 
 ### Tests ###
 
