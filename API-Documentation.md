@@ -53,7 +53,7 @@ Methods [ GET ]
 
 
 ## Method 2: Get all public posts
-URL: http://hindlebook.tamarabyte.com/posts   
+URL: http://hindlebook.tamarabyte.com/api/posts   
 Requirement: get all posts marked as public on the server   
 Methods [ GET ]   
 
