@@ -2,7 +2,9 @@
 
 ## Limitations:   
 * Currently, no authentication (Subject to change)  
-* Currently, api urls are prefixed with "api/"  (Subject to change)  
+* Currently, api urls are prefixed with "api/"  (Subject to change) 
+* We are currently using 'content_type' instead of 'content-type' (May not change...)   
+* We do not support the updating of comments, due to permissions... (May not change...)  
 
 ## Method 1: Get all visible posts  
 URL: http://hindlebook.tamarabyte.com/api/author/posts   
@@ -196,7 +198,7 @@ Methods [ GET, POST, PUT ]
       "origin": "http://hindlebook.tamarabyte.com",   
       "description": "A Post. What else would it be?",  
       "content_type": "text/html",   
-      "content": "Does anyone even use this server? edit: I guess so.",   
+      "content": "Does anyone even use this server? EDIT: I guess so.",   
       "categories": ["#selfie"],   
       "comments": [ {
           "author": {
@@ -229,7 +231,7 @@ Methods [ GET, POST, PUT ]
           "origin": "http://hindlebook.tamarabyte.com",   
           "description": "A Post. What else would it be?",  
           "content_type": "text/html",   
-          "content": "Does anyone even use this server? edit: I guess so.",   
+          "content": "Does anyone even use this server? EDIT: I guess so.",   
           "categories": ["#selfie"],   
           "comments": [ {
               "author": {
@@ -254,4 +256,3 @@ Methods [ GET, POST, PUT ]
         } 
       ] 
     }    
-
