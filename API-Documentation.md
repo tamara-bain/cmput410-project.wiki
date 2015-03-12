@@ -1,4 +1,4 @@
-# API Documentation for Team 9  
+# API Documentation for Hindlebook
 
 ## Limitations:   
 * Currently, no authentication (Subject to change)  
@@ -145,7 +145,7 @@ Methods [ GET ]
 ## Method 4: Access to a post
 URL: http://hindlebook.tamarabyte.com/api/post/{POST_ID}  
 Requirement: get access to a single post with id = {POST_ID}     
-Methods [ GET, POST, PUT ]   
+Methods [ GET, POST, PUT ], where POST=GET and PUT=UPDATE/CREATE (Not how i'd do it, but not my spec)    
 
 ####Request example:  
     POST /api/post/6a6cffd3-c388-431d-ace9-f4e5bcb3cb87 HTTP/1.1  
@@ -256,3 +256,87 @@ Methods [ GET, POST, PUT ]
         } 
       ] 
     }    
+
+
+
+## Method 5: Author to Author Friendship querying    
+URL: http://hindlebook.tamarabyte.com/api/friends/{AUTHOR_ID}/{AUTHOR_ID}    
+Requirement: Find out if two authors are friends   
+Methods [ GET ]   
+
+####Request example:  
+    GET /api/friends/cce8a55c-a3ee-4fb6-933e-2b13463844a4/e4a522a9-9084-4a3d-82bb-77c74c75b969 HTTP/1.1  
+    Host: hindlebook.tamarabyte.com:80   
+    Content-Type: application/json  
+
+####Response example:     
+    {
+      "query": "friends",
+      "friends": "YES",
+      "authors": [
+        "cce8a55c-a3ee-4fb6-933e-2b13463844a4",
+        "e4a522a9-9084-4a3d-82bb-77c74c75b969"
+      ]
+    }
+
+
+## Method 6: Bulk Author Friendship querying    
+URL: http://hindlebook.tamarabyte.com/api/friends/{AUTHOR_ID} 
+Requirement: Find out if an author is friends with a number of other Authors
+Methods [ POST ]   
+
+####Request example:  
+    POST /api/friends/cce8a55c-a3ee-4fb6-933e-2b13463844a4 HTTP/1.1  
+    Host: hindlebook.tamarabyte.com:80   
+    Content-Type: application/json  
+
+    {
+      "query": "friends",
+      "author": "cce8a55c-a3ee-4fb6-933e-2b13463844a4",
+      "authors": [
+        "e4a522a9-9084-4a3d-82bb-77c74c75b969",
+        "85acb812-5380-4971-8c1d-845cfe1b4539",
+        "b757ce39-960b-4702-baf8-3ad4ed29bcdb"
+      ]
+    }
+
+####Response example:     
+    {
+      "query": "friends",
+      "friends": [
+        "e4a522a9-9084-4a3d-82bb-77c74c75b969"
+      ],
+      "author": "cce8a55c-a3ee-4fb6-933e-2b13463844a4"
+    }
+
+
+
+## Method 7: Friend Requesting
+URL: http://hindlebook.tamarabyte.com/api/friendrequest   
+Requirement: Make friend requests via API call
+Methods [ POST ]   
+
+####Request example:  
+    POST /api/friendrequest HTTP/1.1  
+    Host: hindlebook.tamarabyte.com:80   
+    Content-Type: application/json  
+
+    {
+      "query": "friendrequest",
+      "author": {
+          "id": "debc6a23-84b3-4749-bd30-0fc8c1f70012",
+          "host": "http://hindlebook.tamarabyte.com",
+          "displayname": "Tamara"
+      },
+      "friend": {
+          "id": "c9024ae6-763b-43be-ab77-6d968fac5288",
+          "host":"http://hindlebook.tamarabyte.com",
+          "displayname":"Mark",
+          "url":"http://hindlebook.tamarabyte.com/author/152c5ee9-976f-48e5-934c-9ee163582d78"
+      }
+    }
+
+####Response example:     
+    200 OK           - if both exist
+    404 NOT FOUND    - one of the friends do not exist
+    400 BAD REQUEST  - Malformed request
