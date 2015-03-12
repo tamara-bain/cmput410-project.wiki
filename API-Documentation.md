@@ -1,5 +1,7 @@
 # API Documentation for Hindlebook
 
+If any errors, inconsistencies, or problems are encountered when attempting to interface with our API, please contact mark.galloway@ualberta.ca directly.
+
 ## Limitations:   
 * Currently, no authentication (Subject to change)  
 * Currently, api urls are prefixed with "api/"  (Subject to change) 
