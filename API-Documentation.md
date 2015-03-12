@@ -281,8 +281,8 @@ Methods [ GET ]
 
 
 ## Method 6: Bulk Author Friendship querying    
-URL: http://hindlebook.tamarabyte.com/api/friends/{AUTHOR_ID} 
-Requirement: Find out if an author is friends with a number of other Authors
+URL: http://hindlebook.tamarabyte.com/api/friends/{AUTHOR_ID}   
+Requirement: Find out if an author is friends with a number of other Authors   
 Methods [ POST ]   
 
 ####Request example:  
