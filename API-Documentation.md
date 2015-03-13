@@ -5,7 +5,7 @@ If any errors, inconsistencies, or problems are encountered when attempting to i
 ## Limitations:   
 * Currently, no authentication (Subject to change)  
 * Currently, api urls are prefixed with "api/"  (Subject to change) 
-* We are currently using 'content_type' instead of 'content-type' (May not change...)   
+* ~~We are currently using 'content_type' instead of 'content-type' (May not change...)~~   
 * ~~We do not support the updating of comments, due to permissions... (May not change...)~~
 * We only support the complete updating of comments. All fields are required.  
 * We support partial updates to Posts, with the exception of Authors. The author of a Post cannot be changed.     
@@ -27,7 +27,7 @@ Methods [ GET ]
           "source": "http://hindlebook.tamarabyte.com",   
           "origin": "http://hindlebook.tamarabyte.com",   
           "description": "A Post. What else would it be?",  
-          "content_type": "text/html",   
+          "content-type": "text/html",   
           "content": "Does anyone even use this server?",   
           "categories": ["#selfie"],   
           "comments": [ {
@@ -73,7 +73,7 @@ Methods [ GET ]
           "source": "http://hindlebook.tamarabyte.com",   
           "origin": "http://hindlebook.tamarabyte.com",   
           "description": "A Post. What else would it be?",  
-          "content_type": "text/html",   
+          "content-type": "text/html",   
           "content": "Does anyone even use this server?",   
           "categories": ["#selfie"],   
           "comments": [ {
@@ -118,7 +118,7 @@ Methods [ GET ]
           "source": "http://hindlebook.tamarabyte.com",   
           "origin": "http://hindlebook.tamarabyte.com",   
           "description": "A Post. What else would it be?",  
-          "content_type": "text/html",   
+          "content-type": "text/html",   
           "content": "Does anyone even use this server?",   
           "categories": ["#selfie"],   
           "comments": [ {
@@ -163,7 +163,7 @@ Methods [ GET, POST, PUT ], where POST=GET and PUT=UPDATE/CREATE (Not how i'd do
           "source": "http://hindlebook.tamarabyte.com",   
           "origin": "http://hindlebook.tamarabyte.com",   
           "description": "A Post. What else would it be?",  
-          "content_type": "text/html",   
+          "content-type": "text/html",   
           "content": "Does anyone even use this server?",   
           "categories": ["#selfie"],   
           "comments": [ {
@@ -201,7 +201,7 @@ Methods [ GET, POST, PUT ], where POST=GET and PUT=UPDATE/CREATE (Not how i'd do
       "source": "http://hindlebook.tamarabyte.com",   
       "origin": "http://hindlebook.tamarabyte.com",   
       "description": "A Post. What else would it be?",  
-      "content_type": "text/html",   
+      "content-type": "text/html",   
       "content": "Does anyone even use this server? EDIT: I guess so.",   
       "categories": ["#selfie"],   
       "comments": [ {
@@ -234,7 +234,7 @@ Methods [ GET, POST, PUT ], where POST=GET and PUT=UPDATE/CREATE (Not how i'd do
           "source": "http://hindlebook.tamarabyte.com",   
           "origin": "http://hindlebook.tamarabyte.com",   
           "description": "A Post. What else would it be?",  
-          "content_type": "text/html",   
+          "content-type": "text/html",   
           "content": "Does anyone even use this server? EDIT: I guess so.",   
           "categories": ["#selfie"],   
           "comments": [ {
