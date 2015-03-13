@@ -6,7 +6,9 @@ If any errors, inconsistencies, or problems are encountered when attempting to i
 * Currently, no authentication (Subject to change)  
 * Currently, api urls are prefixed with "api/"  (Subject to change) 
 * We are currently using 'content_type' instead of 'content-type' (May not change...)   
-* We do not support the updating of comments, due to permissions... (May not change...)  
+* ~~We do not support the updating of comments, due to permissions... (May not change...)~~
+* We only support the complete updating of comments. All fields are required.  
+* We support partial updates to Posts, with the exception of Authors. The author of a Post cannot be changed.     
 
 ## Method 1: Get all visible posts  
 URL: http://hindlebook.tamarabyte.com/api/author/posts   
