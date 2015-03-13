@@ -9,6 +9,7 @@ If any errors, inconsistencies, or problems are encountered when attempting to i
 * ~~We do not support the updating of comments, due to permissions... (May not change...)~~
 * We only support the complete updating to the comments of a post. For example, if your post update includes "comments":[], this will clear all original comments from the post. If you do not want this behaviour, do not include "comments"
 * We support partial updates to Posts, with the exception of Authors. The author of a Post cannot be changed.     
+* We are currently not provide ""url" field.  
 
 ## Method 1: Get all visible posts  
 URL: http://hindlebook.tamarabyte.com/api/author/posts   
