@@ -17,7 +17,7 @@ Requirement: get posts that are visible to the currently authenticated user
 Methods [ GET ]   
 
 ####Request example:  
-    PUT /api/author/posts HTTP/1.1  
+    GET /api/author/posts HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
 
