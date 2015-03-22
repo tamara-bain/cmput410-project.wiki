@@ -3,13 +3,23 @@
 If any errors, inconsistencies, or problems are encountered when attempting to interface with our API, please contact mark.galloway@ualberta.ca directly.
 
 ## Limitations:   
-* Currently, no authentication (Subject to change)  
+* ~~Currently, no authentication (Subject to change)~~  
 * Currently, api urls are prefixed with "api/"  (Subject to change) 
 * ~~We are currently using 'content_type' instead of 'content-type' (May not change...)~~   
 * ~~We do not support the updating of comments, due to permissions... (May not change...)~~
 * We only support the complete updating to the comments of a post. For example, if your post update includes "comments":[], this will clear all original comments from the post. If you do not want this behaviour, do not include "comments"
 * We support partial updates to Posts, with the exception of Authors. The author of a Post cannot be changed.     
 * We are currently not providing the "url" field.  
+
+## Authentication:
+HTTP Basic Auth.    
+**Authentication: 'host:password'** format. Please contact me directly for this.   
+Additionally, we require information for the authenticated user that you are vouching for. This will come in the form of an additional header.   
+**Username: {username}:{uuid}**   
+
+How do you add these to curl? Like so:   
+curl -u host:password -H "Username: Mark:152c5ee9-976f-48e5-934c-9ee163582d78"  http://some/service/url   
+
 
 ## Method 1: Get all visible posts  
 URL: http://hindlebook.tamarabyte.com/api/author/posts   
@@ -19,7 +29,8 @@ Methods [ GET ]
 ####Request example:  
     GET /api/author/posts HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
-    Content-Type: application/json  
+    Content-Type: application/json
+    Username: username:uuid   
 
 ####Response example:     
     {   
@@ -111,6 +122,7 @@ Methods [ GET ]
     GET /api/author/152c5ee9-976f-48e5-934c-9ee163582d79/posts HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
+    Username: username:uuid   
 
 ####Response example:     
     {   
@@ -150,12 +162,13 @@ Methods [ GET ]
 ## Method 4: Access to a post
 URL: http://hindlebook.tamarabyte.com/api/post/{POST_ID}  
 Requirement: get access to a single post with id = {POST_ID}     
-Methods [ GET, POST, PUT ], where POST=GET and PUT=UPDATE/CREATE (Not how i'd do it, but not my spec)    
+Methods [ GET, POST, PUT ], where POST=INSERT and PUT=UPDATE/INSERT
 
 ####Request example:  
     POST /api/post/6a6cffd3-c388-431d-ace9-f4e5bcb3cb87 HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
+    Username: username:uuid   
 
 ####Response example:     
     {   
@@ -196,6 +209,7 @@ Methods [ GET, POST, PUT ], where POST=GET and PUT=UPDATE/CREATE (Not how i'd do
     PUT /api/post/6a6cffd3-c388-431d-ace9-f4e5bcb3cb87 HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
+    Username: username:uuid
 
     {      
       "title": "Ugh, I hate thinking up titles.",   
@@ -273,6 +287,7 @@ Methods [ GET ]
     GET /api/friends/cce8a55c-a3ee-4fb6-933e-2b13463844a4/e4a522a9-9084-4a3d-82bb-77c74c75b969 HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
+    Username: username:uuid   
 
 ####Response example:     
     {
@@ -325,6 +340,7 @@ Methods [ POST ]
     POST /api/friendrequest HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
+    Username: username:uuid   
 
     {
       "query": "friendrequest",
