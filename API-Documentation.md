@@ -14,8 +14,8 @@ If any errors, inconsistencies, or problems are encountered when attempting to i
 ## Authentication:
 HTTP Basic Auth.    
 **Authentication: 'host:password'** format. Please contact me directly for this.   
-Additionally, we require information for the authenticated user that you are vouching for. This will come in the form of an additional header.   
-**Username: {username}:{uuid}**   
+Additionally, we require information for the user that you are vouching for. This will come in the form of an additional header.   
+**UUID: {uuid}**   
 
 How do you add these to curl? Like so:   
 curl -u host:password -H "Username: Mark:152c5ee9-976f-48e5-934c-9ee163582d78"  http://some/service/url   
