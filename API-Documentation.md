@@ -30,7 +30,7 @@ Methods [ GET ]
     GET /api/author/posts HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json
-    Username: username:uuid   
+    Uuid: {uuid}   
 
 ####Response example:     
     {   
@@ -122,7 +122,7 @@ Methods [ GET ]
     GET /api/author/152c5ee9-976f-48e5-934c-9ee163582d79/posts HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
-    Username: username:uuid   
+    Uuid: {uuid} 
 
 ####Response example:     
     {   
@@ -168,7 +168,7 @@ Methods [ GET, POST, PUT ], where POST=INSERT and PUT=UPDATE/INSERT
     POST /api/post/6a6cffd3-c388-431d-ace9-f4e5bcb3cb87 HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
-    Username: username:uuid   
+    Uuid: {uuid}   
 
 ####Response example:     
     {   
@@ -209,7 +209,7 @@ Methods [ GET, POST, PUT ], where POST=INSERT and PUT=UPDATE/INSERT
     PUT /api/post/6a6cffd3-c388-431d-ace9-f4e5bcb3cb87 HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
-    Username: username:uuid
+    Uuid: {uuid}
 
     {      
       "title": "Ugh, I hate thinking up titles.",   
@@ -287,7 +287,7 @@ Methods [ GET ]
     GET /api/friends/cce8a55c-a3ee-4fb6-933e-2b13463844a4/e4a522a9-9084-4a3d-82bb-77c74c75b969 HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
-    Username: username:uuid   
+    Uuid: {uuid}   
 
 ####Response example:     
     {
@@ -340,7 +340,7 @@ Methods [ POST ]
     POST /api/friendrequest HTTP/1.1  
     Host: hindlebook.tamarabyte.com:80   
     Content-Type: application/json  
-    Username: username:uuid   
+    Uuid: {uuid}      
 
     {
       "query": "friendrequest",
